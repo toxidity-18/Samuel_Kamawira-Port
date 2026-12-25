@@ -16,7 +16,7 @@ export const projectsData = [
     github: "https://github.com/toxidity-18/SMARTSACCO-AI-Agent-",
     liveDemo: "https://smartsacco-frontend-ai-agent.streamlit.app/",
     caseStudyRoute: "/projects/smartsacco-ai",
-    image: "/images/smartsacco-placeholder.jpg" // We'll create a placeholder visual
+    image: "/images/smartsacco-placeholder.jpg"
   },
   {
     id: "credit-risk-analysis",
@@ -52,7 +52,7 @@ export const projectsData = [
       "Technical documentation"
     ],
     github: "https://github.com/toxidity-18/LogBook",
-    liveDemo: null, // No live demo available
+    liveDemo: null,
     caseStudyRoute: "/projects/internship-logbook",
     image: "/images/logbook-placeholder.jpg"
   },
@@ -74,7 +74,7 @@ export const projectsData = [
       "Lesson creation and management",
       "Database-backed user and lesson records"
     ],
-    github: null, // Will be added when project is public
+    github: "https://github.com/toxidity-18/Code-Kid-", // <-- UPDATED
     liveDemo: null,
     caseStudyRoute: "/projects/codekids",
     image: "/images/codekids-placeholder.jpg"

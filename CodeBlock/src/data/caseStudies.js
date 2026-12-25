@@ -97,7 +97,7 @@ export const caseStudiesData = {
     resources: {
       github: "https://github.com/toxidity-18/SMARTSACCO-AI-Agent-",
       liveDemo: "https://smartsacco-frontend-ai-agent.streamlit.app/",
-      screenshots: [] // Will be added later
+      screenshots: []
     }
   },
 
@@ -198,7 +198,7 @@ export const caseStudiesData = {
     resources: {
       github: "https://github.com/toxidity-18/Fortune-Credit-Data-Analysis-",
       liveDemo: "https://fortunecreditriskanalysis.streamlit.app/",
-      screenshots: [] // Will be added later
+      screenshots: []
     }
   },
 
@@ -298,7 +298,7 @@ export const caseStudiesData = {
     resources: {
       github: "https://github.com/toxidity-18/LogBook",
       liveDemo: null,
-      screenshots: [] // Will be added later
+      screenshots: []
     }
   },
 
@@ -407,10 +407,10 @@ export const caseStudiesData = {
       "Iterative development allows for course correction based on learning"
     ],
     resources: {
-      github: null, // Will be added when project is public
+      github: "https://github.com/toxidity-18/Code-Kid-", // <-- UPDATED
       liveDemo: null,
       screenshots: [],
-      developmentJournal: true // Indicates this project has an ongoing development journal
+      developmentJournal: true
     }
   }
 };
