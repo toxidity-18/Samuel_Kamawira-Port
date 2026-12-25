@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+/* Light mode colors (default) */
+@theme {
+  --color-background: #FAFAF8;
+  --color-surface: #FFFFFF;
+  --color-primary: #1F2328;
+  --color-secondary: #5B6470;
+  --color-accent: #2563EB;
+  --color-accent-hover: #1D4ED8;
+  --color-border: #E5E3DD;
+  --font-family-sans: 'Inter', system-ui, sans-serif;
+}
+
+/* Dark mode colors */
+.dark {
+  --color-background: #0F1115;
+  --color-surface: #1A1D23;
+  --color-primary: #F5F5F5;
+  --color-secondary: #A0A4AB;
+  --color-accent: #3B82F6;
+  --color-accent-hover: #2563EB;
+  --color-border: #2A2E36;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-primary);
+    font-family: var(--font-family-sans);
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Respect user's motion preferences */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Add scroll offset for fixed navbar */
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+@layer components {
+  .btn-primary {
+    background-color: var(--color-accent);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.375rem;
+    font-weight: 500;
+    transition: background-color 0.2s;
+  }
+  
+  .btn-primary:hover {
+    background-color: var(--color-accent-hover);
+  }
+  
+  .btn-secondary {
+    background-color: transparent;
+    border: 1px solid var(--color-border);
+    color: var(--color-primary);
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.375rem;
+    font-weight: 500;
+    transition: background-color 0.2s, border-color 0.2s;
+  }
+  
+  .btn-secondary:hover {
+    background-color: var(--color-surface);
+    border-color: var(--color-accent);
+  }
+}
