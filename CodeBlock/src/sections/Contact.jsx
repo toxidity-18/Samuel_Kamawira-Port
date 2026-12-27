@@ -98,7 +98,7 @@ export default function Contact() {
         {/* CV Download */}
         <div className="text-center pt-4 border-t border-border">
           <a 
-            href="/documents/cv.pdf"
+            href="/documents/SAMUEL KAMAWIRA JUNIOR SOFTWARE DEVELOPER _ TECHNICAL SUPPORT & QA _  RESUME|CV.pdf"
             download
             className="btn-primary inline-flex items-center gap-2"
           >
